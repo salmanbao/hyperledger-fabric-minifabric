@@ -1,4 +1,5 @@
 # Byte-compiled / optimized / DLL files
 vars/*
 *.retry
-.vscode
+config.bat
+node_modules
